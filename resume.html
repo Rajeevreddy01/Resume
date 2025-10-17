@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Banda Rajeev Reddy — Resume</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#ffffff;
+      --text:#111111;
+      --muted:#666;
+      --accent:#000;
+      --line:#d1d1d1;
+      --maxw:900px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:var(--bg);font-family:Inter,system-ui,'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;color:var(--text);-webkit-font-smoothing:antialiased}
+    .sheet{max-width:var(--maxw);margin:28px auto;padding:44px 52px;border-radius:2px}
+
+    /* Header */
+    header{ text-align:center;margin-bottom:18px}
+    .name{font-family:Montserrat,Inter,Arial,sans-serif;font-size:36px;letter-spacing:1px;font-weight:800;margin:0}
+    .contact{font-size:13px;color:var(--muted);margin-top:8px}
+    .contact a{color:var(--muted);text-decoration:none}
+
+    hr.section-sep{border:0;border-top:2px solid var(--line);margin:18px 0}
+
+    /* Two column style for dates on right */
+    .section{margin:12px 0}
+    .section .section-title{font-weight:700;margin-bottom:10px}
+
+    .edu-item{display:grid;grid-template-columns:1fr 160px;align-items:start;gap:20px;padding:8px 0}
+    .edu-item .left{ }
+    .edu-item .right{text-align:right;color:var(--muted);font-weight:600}
+    .muted{color:var(--muted);font-size:14px}
+    .bold{font-weight:600}
+
+    /* key skills two column bullets */
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+    ul{margin:6px 0 14px 18px;padding:0}
+    li{margin:6px 0}
+
+    /* Projects and Achievements */
+    .project-item{margin:8px 0}
+    .project-title{font-weight:700}
+    .achievements li{margin:8px 0}
+
+    footer{margin-top:18px}
+
+    /* Print like look */
+    @media print{
+      body{background:white}
+      .sheet{box-shadow:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <header>
+      <h1 class="name">BANDA RAJEEV REDDY</h1>
+      <div class="contact">Hyderabad, Telangana  |  +91 6301547422  |  <a href="mailto:rajeevry9550@gmail.com">rajeevry9550@gmail.com</a><br>
+      <a href="https://www.linkedin.com/in/rajeev-reddy-banda-835367315/">LinkedIn:https://www.linkedin.com/in/rajeev-reddy-banda-835367315/</a>  <span style="display:inline-block;width:12px"></span> 
+       <a href="https://github.com/Rajeevreddy01">GitHub:https://github.com/Rajeevreddy01</a>
+      </div>
+    </header>
+
+    <hr class="section-sep">
+
+    <section class="section">
+      <div class="section-title">OBJECTIVE</div>
+      <div class="muted">Aspiring Computer Science Engineer,an aim to be associated with a progressive organization which offers an excellent atmosphere to prove myself by utilizing all technical knowledge into practice and profit myself with experience and valuable knowledge for the development and growth of organization.</div>
+    </section>
+
+    <hr class="section-sep">
+
+    <section class="section">
+      <div class="section-title">EDUCATION</div>
+
+      <div class="edu-item">
+        <div class="left">
+          <div class="bold">B.Tech in Computer Science and Engineering</div>
+          <div class="muted">Anurag University</div>
+          <div class="muted">Current CGPA : 9.15</div>
+        </div>
+        <div class="right">Aug 2023-Jul 2027</div>
+      </div>
+
+      <div class="edu-item">
+        <div class="left">
+          <div class="bold">Intermediate(MPC)</div>
+          <div class="muted">Narayana Junior College</div>
+          <div class="muted">Percentage : 94.2%</div>
+        </div>
+        <div class="right">Jun 2021-May 2023</div>
+      </div>
+
+      <div class="edu-item">
+        <div class="left">
+          <div class="bold">10th Standard</div>
+          <div class="muted">Candor Shrine I School</div>
+          <div class="muted">Percentage : 93%</div>
+        </div>
+        <div class="right">Jun 2011-June 2021</div>
+      </div>
+    </section>
+
+    <hr class="section-sep">
+
+    <section class="section">
+      <div class="section-title">KEY SKILLS</div>
+      <div class="two-col">
+        <div>
+          <ul>
+            <li><strong>Languages</strong> — Python,SQL,HTML,Java,Java Script</li>
+            <li><strong>Tools and Platforms</strong> — VS Code, Git Hub</li>
+          </ul>
+        </div>
+        <div></div>
+      </div>
+    </section>
+
+    <hr class="section-sep">
+
+    <section class="section">
+      <div class="section-title">PROJECTS</div>
+
+      <div class="project-item">
+        <div class="project-title">Bus Reservation System(C + Data Structures) :</div>
+        <div class="muted">Implemented a Bus Reservation System using C with DataStructures and ArrayList for book storage and retrieval. Developed features for Login, Ticket reservation, Checking Bus status, Ticket Cancellation . Integrated a menu-driven interface for efficient user interaction.</div>
+      </div>
+
+      <div class="project-item">
+        <div class="project-title">Food Waste Management(HTML,CSS) :</div>
+        <div class="muted">Built an Food waste management website using HTML and CSS. Implemented features like Find food, Donate food, with Contact details with an integrated menu-driven interface for efficient user interaction.</div>
+      </div>
+
+      <div class="project-item">
+        <div class="project-title">Freelance Services(Webpage):</div>
+        <div class="muted">Developed and presented a web-based freelancing services platforms showcasing responsive design, service booking forms, and dynamic confirmation .</div>
+      </div>
+    </section>
+
+    <hr class="section-sep">
+
+    <section class="section">
+      <div class="section-title">ACHIVEMENTS</div>
+      <ul class="achievements">
+        <li>Organized multiple technical and non-technical events at college, demonstrating leadership and teamwork skills.</li>
+        <li>Participated in IOT development workshops.</li>
+        <li>Completed Cloud Engineering Course in Google Cloud Career Launchpad.</li>
+        <li>Completed Gen AI course from Google Cloud Career Launchpad.</li>
+      </ul>
+    </section>
+
+  </div>
+</body>
+</html>
